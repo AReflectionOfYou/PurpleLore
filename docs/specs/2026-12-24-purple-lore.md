@@ -179,10 +179,52 @@ The correct option is in bold. Keep the options in this order.
 
 ## Done checklist
 
-- [ ] All acceptance tests pass (say which were run and how).
-- [ ] README updated for anything a user or maintainer needs to know.
-- [ ] Nothing committed that breaks a standing policy.
-- [ ] Any git steps for Mike given as GitHub Desktop actions.
-- [ ] Outcome section added at the bottom of this spec.
-- [ ] Reviewer run on the branch; anything serious fixed and the reviewer run once more; its final report saved in `docs/reviews/` and its verdict given to Mike.
-- [ ] Every source link opened and recorded in `docs/sources.md`.
+- [ ] All acceptance tests pass (say which were run and how). *Tests 3 and 5 need Mike: see the Outcome.*
+- [x] README updated for anything a user or maintainer needs to know.
+- [x] Nothing committed that breaks a standing policy.
+- [x] Any git steps for Mike given as GitHub Desktop actions.
+- [x] Outcome section added at the bottom of this spec.
+- [x] Reviewer run on the branch; anything serious fixed and the reviewer run once more; its final report saved in `docs/reviews/` and its verdict given to Mike.
+- [x] Every source link opened and recorded in `docs/sources.md`.
+
+## Outcome
+
+**December 24, 2026.** PurpleLore is live at <https://areflectionofyou.github.io/PurpleLore/>. The Lores panel and the Lores page are live at <https://areflectionofyou.github.io/> and <https://areflectionofyou.github.io/lores/>.
+
+**What was built**
+
+- **The game:** `index.html`, `quiz.js` and `icon.svg`, plus an unmodified copy of `lores-core/` from the LoresCore 0.1.0 release. There is no other game code.
+- **Questions:** all 15 are word for word as above, with options in the same order. A script compared them with this spec and found no differences.
+- **Score titles:** Bandwagon (0–3), Tailgater (4–7), Season Ticket Holder (8–11), Team Captain (12–14) and Bud Grant (15).
+- **Color and icon:** the color is a purple, `#5b3f8f`, with no gold. The icon is a white open book on that purple. Mike approved it on December 24, 2026.
+- **Source check:** every link was opened on December 24, 2026. See `docs/sources.md`. All 15 questions pass and no fact was in doubt. Two links were dead and were replaced with sources of the same quality; no question, answer or fact changed.
+  - Question 7: the NFL.com "100 Greatest Teams" page now returns 404. Replaced with NFL.com's article on the 1998 NFC Championship.
+  - Question 15: the old MNopedia address now ends at a 404. Replaced with the same MNopedia article at its new address on mnhs.org.
+- **Workflows:** **Quiz check** runs on every pull request and push. **Update LoresCore** runs weekly. Both are copied unchanged from the LoresCore templates. The setting that lets workflows open pull requests is turned on.
+- **Home site:** a Lores panel with one card ("The Lore games", which opens the Lores page). The page is built from `lores/games.js`, and its first entry is PurpleLore, with its caption, its icon (`icons/purple-lore.svg`) and **Play now**. Adding a game takes one entry in `games.js`, plus its icon. The README and the instructions at the top of `products.js` explain this.
+- **Additions not in the spec:** `tests/browser-acceptance.mjs`, which plays the game on disk or live, and the review report in `docs/reviews/`.
+
+**Acceptance tests**
+
+1. **Run on the live address** in headless Chromium at phone sizes from 320 to 390 wide, in light and dark. The 15 questions appear one at a time, in tier order, with no sideways scrolling, and the Start button fits without scrolling. Not yet tried on a real iPhone.
+2. **Run:** after right and wrong answers, the right answer is marked in words, the fact is shown, and each source link opens in a new tab.
+3. **Needs Mike:** reading questions aloud to someone.
+4. **Run:** a game with 10 right scores "10 out of 15", titled "Season Ticket Holder". Its rows read Easy 5 of 5, Famous eras 3 of 5 and Deep cuts 2 of 5, matching the answers given.
+5. **Partly run:** **Copy results** gives exactly the agreed shape ("PurpleLore: 10/15", the title, three rows and the address), with no question, option or fact in it. **Needs Mike:** sharing to Messages from an iPhone.
+6. **Run:**
+   - There are no images on the page apart from the tab icon, and no logo, helmet, NFL mark or person.
+   - The caption is on the start screen, and the unaffiliated notice is on the start and results screens.
+   - "Vikings" isn't in the name, address or icon.
+7. **Run:** `docs/sources.md` lists all 15 questions with the date.
+8. **Run live at 375 and 1280 wide:**
+   - The home page has a Lores panel with one card, and PurpleLore isn't named on the home page.
+   - The other panels have the same 10 cards as before.
+   - The card opens the Lores page, which shows PurpleLore with its caption, and **Play now** opens the game.
+
+The browser test passes 41 of 41 on disk and 41 of 41 live. The quiz check passes locally and on GitHub.
+
+**Reviewer:** run twice.
+- **First verdict:** merge after small fixes. Its questions about the icon approvals were answered (Mike approved both icons). The README wording and the back link's tap size were fixed.
+- **Final verdict:** ready to merge, with no findings. The report is in `docs/reviews/2026-12-24-first-version.md`.
+
+**Left for Mike:** acceptance tests 3 and 5 on a real iPhone, and looking over the questions one by one, since you may swap some.
