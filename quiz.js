@@ -104,7 +104,7 @@ window.LORE_QUIZ = {
       answer: 'Atlanta Falcons',
       fact: 'Kicker Gary Anderson, perfect all regular season, missed late in the game, and Atlanta won 30\u201327 in overtime.',
       sources: [
-        { name: 'NFL.com, 100 Greatest Teams: 1998 Vikings', url: 'https://nfl.com/100/originals/100-greatest/teams-38' },
+        { name: 'NFL.com, the 1998 NFC Championship', url: 'https://www.nfl.com/news/1998-nfc-championship-09000d5d8060961f' },
         { name: 'ESPN, Vikings timeline', url: 'https://www.espn.com/nfl/s/timeline/vikings/1.html' }
       ]
     },
@@ -206,7 +206,7 @@ window.LORE_QUIZ = {
       fact: 'They lost to the Dallas Cowboys, 38\u201313, on August 5, 1961.',
       sources: [
         { name: 'Vikings.com, team timeline', url: 'https://www.vikings.com/team/legends/timeline' },
-        { name: 'MNopedia, Vikings timeline', url: 'https://mnopedia.org/node/12181' }
+        { name: 'MNopedia, Minnesota Vikings', url: 'https://www.mnhs.org/mnopedia/search/index/group/minnesota-vikings' }
       ]
     }
   ]
