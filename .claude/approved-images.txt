@@ -1,3 +1,4 @@
 # Images Mike has approved under the standing image policy, one path or glob per line.
-# Waiting for Mike's approval: icon.svg, a white open book on purple, drawn as code by Claude.
-# No football or team imagery. To approve it, add the line: icon.svg
+# icon.svg: a white open book on purple, drawn as code by Claude. No football or team imagery.
+# Approved by Mike on 2026-12-24.
+icon.svg
