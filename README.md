@@ -35,7 +35,9 @@ Each Monday the **Update LoresCore** workflow checks for a newer LoresCore relea
 
 GitHub pauses this weekly check after 60 days with no commits, and emails a warning first. To switch it back on, open the repo on github.com, then **Actions > Update LoresCore > Enable workflow**. You can also click **Run workflow** there at any time.
 
-## Publishing (already done; here for reference)
+## Publishing
+
+Claude did all three steps on December 24, 2026; they are here so you can check them or do them again for another game.
 
 1. In GitHub Desktop: **File > Add Local Repository**, pick the `PurpleLore` folder, and click the link to create a repository. Commit to **main**, click **Publish repository**, choose **AReflectionOfYou**, and untick **Keep this code private**.
 2. On github.com, open the repo, then **Settings > Pages**. Choose **Deploy from a branch**, pick **main** and **/ (root)**, and click **Save**. The game appears at the address above after a minute or two.
